@@ -19,7 +19,7 @@ LIMIT_CASES = [
 # order_status(total_sar)  ->  "ready" or "on_hold"
 SPECIAL_CASES = [
     (150, "ready"),  # example: total well above the minimum
-    (99, "on_hold"),  # TC3
+    (99, "on_hold"),  # TC3 - see bug #3
     (100, "ready"),   # TC4
 ]
 
