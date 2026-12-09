@@ -22,10 +22,10 @@ Group Order Split helps 2 to 6 friends order together from an online store and s
 
 ## Team
 
-Lulwa: Product Owner
+Lulua Alshamekh: Product Owner
 
 Hadeel Albuaijan: Software Developer
 
-Nawra: QA Tester
+Nawra Al-hammali: QA Tester
 
-Jory Mohammed Marzooq: QA Engineer
+Jory Marzooq: QA Engineer
