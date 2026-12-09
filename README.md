@@ -19,3 +19,13 @@ Group Order Split helps 2 to 6 friends order together from an online store and s
 2. Make your change on your branch, then open a pull request into main.
 
 3. Ask a teammate to review your pull request. Do not merge your own pull request.
+
+## Team
+
+Lulwa: Product Owner
+
+Hadeel Albuaijan: Software Developer
+
+Nawra: QA Tester
+
+Jory Mohammed Marzooq: QA Engineer
